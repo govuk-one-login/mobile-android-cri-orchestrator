@@ -35,7 +35,7 @@ turbine = "1.2.1"
 uk-gov-logging = "1.0.2" # https://github.com/orgs/govuk-one-login/packages?repo_name=mobile-android-logging
 uk-gov-networking = "0.20.0"
 uk-gov-ui = "20.4.0"
-gov-uk-idcheck = "0.53.14" # https://github.com/govuk-one-login/mobile-id-check-android-sdk/releases
+gov-uk-idcheck = "0.55.0" # https://github.com/govuk-one-login/mobile-id-check-android-sdk/releases
 
 [libraries]
 android-build-tool = { group = "com.android.tools.build", name = "gradle", version.ref = "agp" }
@@ -73,6 +73,7 @@ composable-preview-scanner = { module = "io.github.sergio-sastre.ComposablePrevi
 google-play-review = { module = "com.google.android.play:review", version.ref = "google-play-review" }
 google-play-review-kotlin = { module = "com.google.android.play:review-ktx", version.ref = "google-play-review" }
 google-testparameterinjector = { module = "com.google.testparameterinjector:test-parameter-injector", version.ref = "testparameterinjector" }
+google-testparameterinjector-junit5 = { module = "com.google.testparameterinjector:test-parameter-injector-junit5", version.ref = "testparameterinjector" }
 imposter-config-parser = { group = "io.gatehill.imposter", name = "config-dynamic", version.ref = "imposter" }
 imposter-main = { group = "io.gatehill.imposter", name = "distro-embedded", version.ref = "imposter" }
 imposter-openapi-plugin = { group = "io.gatehill.imposter", name = "mock-openapi", version.ref = "imposter" }
