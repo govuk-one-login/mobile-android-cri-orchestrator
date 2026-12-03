@@ -15,5 +15,6 @@ import uk.gov.logging.api.analytics.logging.v3.AnalyticsLogger
 object AnalyticsSingletonModule {
     @Provides
     @Singleton
-    fun providesAnalyticsLogger(@ApplicationContext context: Context): AnalyticsLogger = ToastingAnalyticsLogger(context)
+    fun providesAnalyticsLogger(@ApplicationContext context: Context): AnalyticsLogger =
+        ToastingAnalyticsLogger(context)
 }

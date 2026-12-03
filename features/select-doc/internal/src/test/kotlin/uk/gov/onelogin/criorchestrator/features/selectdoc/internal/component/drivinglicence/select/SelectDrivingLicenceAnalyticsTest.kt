@@ -16,7 +16,7 @@ import org.junit.runner.RunWith
 import org.mockito.Mockito.spy
 import org.mockito.kotlin.given
 import org.mockito.kotlin.mock
-import uk.gov.logging.api.v3dot1.logger.asLegacyEvent
+import uk.gov.logging.api.v3.v3dot1.logger.asLegacyEvent
 import uk.gov.logging.api.v3dot1.model.TrackEvent
 import uk.gov.logging.api.v3dot1.model.ViewEvent
 import uk.gov.onelogin.criorchestrator.features.idcheckwrapper.internalapi.nfc.NfcChecker
