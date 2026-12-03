@@ -30,7 +30,6 @@ dependencies {
     implementation(projects.libraries.navigation)
 
     testImplementation(testFixtures(projects.libraries.analytics))
-
 }
 
 mavenPublishingConfig {
