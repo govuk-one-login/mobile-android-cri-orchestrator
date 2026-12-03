@@ -16,7 +16,7 @@ import org.junit.jupiter.api.assertInstanceOf
 import org.mockito.kotlin.mock
 import uk.gov.android.network.service.v2.NetworkService
 import uk.gov.logging.api.analytics.logging.AnalyticsLogger
-import uk.gov.logging.testdouble.SystemLogger
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.Config
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.SdkConfigKey
 import uk.gov.onelogin.criorchestrator.libraries.testing.assertions.assertExceptionEquals
@@ -40,7 +40,7 @@ class RememberCriOrchestratorKtTest {
             authenticatedHttpClient = mock<NetworkService>(),
             analyticsLogger = mock<AnalyticsLogger>(),
             initialConfig = initialConfig,
-            logger = SystemLogger(),
+            logger = MemorisedLogger(),
             applicationContext = mock(),
         )
 

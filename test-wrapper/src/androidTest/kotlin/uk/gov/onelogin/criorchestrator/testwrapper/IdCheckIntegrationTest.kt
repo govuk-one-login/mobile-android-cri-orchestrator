@@ -22,7 +22,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import uk.gov.android.ui.theme.m3.GdsTheme
-import uk.gov.logging.testdouble.SystemLogger
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.logging.testdouble.analytics.FakeAnalyticsLogger
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.Config
 import uk.gov.onelogin.criorchestrator.sdk.publicapi.createTestInstance
@@ -69,7 +69,7 @@ class IdCheckIntegrationTest {
                 ),
             testDispatcher = UnconfinedTestDispatcher(testScope.testScheduler),
             analyticsLogger = FakeAnalyticsLogger(),
-            logger = SystemLogger(),
+            logger = MemorisedLogger(),
         )
 
     @Test
