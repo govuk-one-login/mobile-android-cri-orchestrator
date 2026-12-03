@@ -257,11 +257,10 @@ class SyncIdCheckViewModel(
             try {
                 sessionStore.read().value!!.journeyType
             } catch (e: NullPointerException) {
-                val errorMessage = "No session found in Session Store nor Saved State Handle"
                 logger.error(
                     tag = this::class.java.simpleName,
-                    message = errorMessage,
-                    throwable = IllegalStateException(errorMessage),
+                    message = "No session found in Session Store nor Saved State Handle",
+                    throwable = e,
                 )
                 throw e
             }
