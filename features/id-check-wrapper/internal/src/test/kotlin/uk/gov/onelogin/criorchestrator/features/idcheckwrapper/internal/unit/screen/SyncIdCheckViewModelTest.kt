@@ -333,6 +333,26 @@ class SyncIdCheckViewModelTest {
     }
 
     @Test
+    fun `given no session in the sessionStore or saved state then it logs the error and rethrows`() {
+        val exception =
+            assertThrows<NullPointerException> {
+                SyncIdCheckViewModel(
+                    configStore = configStore,
+                    logger = logger,
+                    launcherDataReader = launcherDataReader,
+                    analytics = analytics,
+                    sessionStore = FakeSessionStore(session = null),
+                    idCheckSdkActiveStateStore = idCheckSdkActiveStateStore,
+                    savedStateHandle = SavedStateHandle(),
+                    dispatchers = dispatchers,
+                )
+            }
+
+        assertTrue(logger.contains("No session found in Session Store nor Saved State Handle"))
+        assertTrue(logger.contains(exception))
+    }
+
+    @Test
     fun `given manual launcher isn't enabled, when stub exit state is selected, it throws`() = runTest {
         enableManualLauncher = false
         viewModel.state.test {

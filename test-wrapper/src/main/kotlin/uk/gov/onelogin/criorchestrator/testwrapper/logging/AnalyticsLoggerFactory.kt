@@ -8,7 +8,6 @@ import uk.gov.logging.impl.analytics.v3.FirebaseAnalyticsLogger
 import uk.gov.logging.impl.v3.LogcatLogger
 
 object AnalyticsLoggerFactory {
-
     @VisibleForTesting
     internal var testAnalyticsLogger: AnalyticsLogger? = null
 
