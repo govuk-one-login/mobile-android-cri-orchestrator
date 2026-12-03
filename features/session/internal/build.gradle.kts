@@ -36,6 +36,7 @@ dependencies {
     testImplementation(libs.kotlinx.coroutines)
     testImplementation(libs.uk.gov.logging.testdouble)
     testImplementation(projects.features.config.publicApi)
+    testImplementation(testFixtures(libs.uk.gov.logging.api))
     testImplementation(testFixtures(projects.features.config.internalApi))
     testImplementation(testFixtures(projects.libraries.analytics))
     testImplementation(testFixtures(projects.libraries.androidUtils))

@@ -35,8 +35,8 @@ import org.junit.runner.RunWith
 import org.mockito.Mockito.mock
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.verifyNoMoreInteractions
-import uk.gov.logging.api.Logger
-import uk.gov.logging.testdouble.SystemLogger
+import uk.gov.logging.api.v3.Logger
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.onelogin.criorchestrator.features.handback.internal.HandbackNavGraphProvider
 import uk.gov.onelogin.criorchestrator.features.handback.internal.R
 import uk.gov.onelogin.criorchestrator.features.handback.internal.analytics.HandbackAnalytics
@@ -528,7 +528,7 @@ interface TestGraph : ViewModelGraph {
             @Provides
             requestAppReview: RequestAppReview = FakeRequestAppReview(),
             @Provides
-            logger: Logger = SystemLogger(),
+            logger: Logger = MemorisedLogger(),
             @Provides
             resourceProvider: ResourceProvider = FakeResourceProvider(),
         ): TestGraph

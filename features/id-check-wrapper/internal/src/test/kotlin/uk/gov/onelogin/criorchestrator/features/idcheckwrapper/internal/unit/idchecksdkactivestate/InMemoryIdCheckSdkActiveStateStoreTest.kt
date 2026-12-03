@@ -3,11 +3,12 @@ package uk.gov.onelogin.criorchestrator.features.idcheckwrapper.internal.unit.id
 import org.junit.jupiter.api.Assertions.assertFalse
 import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.Test
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.logging.testdouble.SystemLogger
 import uk.gov.onelogin.criorchestrator.features.idcheckwrapper.internal.idchecksdkactivestate.InMemoryIdCheckSdkActiveStateStore
 
 class InMemoryIdCheckSdkActiveStateStoreTest {
-    private val logger = SystemLogger()
+    private val logger = MemorisedLogger()
     private val inMemoryIdCheckSdkActiveStateStore = InMemoryIdCheckSdkActiveStateStore(logger)
 
     @Test

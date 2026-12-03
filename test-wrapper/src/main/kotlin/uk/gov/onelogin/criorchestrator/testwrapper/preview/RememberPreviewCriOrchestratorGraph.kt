@@ -3,7 +3,7 @@ package uk.gov.onelogin.criorchestrator.testwrapper.preview
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
-import uk.gov.logging.testdouble.SystemLogger
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.logging.testdouble.analytics.FakeAnalyticsLogger
 import uk.gov.onelogin.criorchestrator.sdk.publicapi.CriOrchestratorSdkExt.create
 import uk.gov.onelogin.criorchestrator.sdk.publicapi.rememberCriOrchestrator
@@ -19,7 +19,7 @@ internal fun rememberPreviewCriOrchestratorGraph(): CriOrchestratorGraph = remem
             authenticatedHttpClient = createStubHttpClient(),
             analyticsLogger = FakeAnalyticsLogger(),
             initialConfig = TestWrapperConfig.provideConfig(LocalResources.current),
-            logger = SystemLogger(),
+            logger = MemorisedLogger(),
             applicationContext = LocalContext.current.applicationContext,
         ),
 )

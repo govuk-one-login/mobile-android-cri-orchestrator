@@ -40,6 +40,7 @@ dependencies {
 
     testImplementation(libs.uk.gov.logging.testdouble)
     testImplementation(projects.features.session.internalApi)
+    testImplementation(testFixtures(libs.uk.gov.logging.api))
     testImplementation(testFixtures(projects.features.config.internalApi))
     testImplementation(testFixtures(projects.features.session.internalApi))
     testImplementation(testFixtures(projects.libraries.analytics))

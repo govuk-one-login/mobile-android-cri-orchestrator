@@ -24,6 +24,7 @@ import org.mockito.kotlin.times
 import org.mockito.kotlin.verify
 import uk.gov.idcheck.repositories.api.vendor.BiometricToken
 import uk.gov.idcheck.sdk.IdCheckSdkExitState
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.logging.testdouble.SystemLogger
 import uk.gov.onelogin.criorchestrator.features.config.internalapi.ConfigStore
 import uk.gov.onelogin.criorchestrator.features.config.internalapi.FakeConfigStore
@@ -57,7 +58,7 @@ import uk.gov.onelogin.criorchestrator.libraries.testing.MainDispatcherExtension
 
 @ExtendWith(MainDispatcherExtension::class)
 class SyncIdCheckViewModelTest {
-    private val logger = SystemLogger()
+    private val logger = MemorisedLogger()
     private val documentVariety = DocumentVariety.NFC_PASSPORT
     private var bypassIdCheckAsyncBackend = false
     private var enableManualLauncher = false

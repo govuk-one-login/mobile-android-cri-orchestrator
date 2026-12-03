@@ -37,6 +37,7 @@ dependencies {
     implementation(projects.features.config.publicApi)
     implementation(projects.features.dev.publicApi)
     implementation(projects.sdk.publicApi)
+    implementation(testFixtures(libs.uk.gov.logging.api))
     implementation(testwrapperlibs.firebase.analytics)
     implementation(testwrapperlibs.firebase.crashlytics)
     implementation(testwrapperlibs.hilt.android)

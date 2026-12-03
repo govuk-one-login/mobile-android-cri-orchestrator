@@ -12,8 +12,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Mockito.mock
-import uk.gov.logging.api.Logger
-import uk.gov.logging.api.analytics.logging.AnalyticsLogger
+import uk.gov.logging.api.v3.Logger
 import uk.gov.onelogin.criorchestrator.testwrapper.MainActivity
 import uk.gov.onelogin.criorchestrator.testwrapper.logging.AnalyticsLoggerFactory
 import uk.gov.onelogin.criorchestrator.testwrapper.logging.LoggerFactory
@@ -26,7 +25,7 @@ class MainActivityTest {
     @Before
     fun setUp() {
         LoggerFactory.testLogger = mock<Logger>()
-        AnalyticsLoggerFactory.testAnalyticsLogger = mock<AnalyticsLogger>()
+        AnalyticsLoggerFactory.testAnalyticsLogger = mock<uk.gov.logging.api.analytics.logging.v3.AnalyticsLogger>()
     }
 
     @Test

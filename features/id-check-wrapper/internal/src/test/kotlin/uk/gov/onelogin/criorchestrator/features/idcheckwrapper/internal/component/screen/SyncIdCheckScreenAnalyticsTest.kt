@@ -13,6 +13,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import uk.gov.idcheck.repositories.api.vendor.BiometricToken
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.logging.api.v3dot1.logger.asLegacyEvent
 import uk.gov.logging.api.v3dot1.model.ViewEvent
 import uk.gov.logging.testdouble.SystemLogger
@@ -75,7 +76,7 @@ class SyncIdCheckScreenAnalyticsTest {
 
     private fun ComposeContentTestRule.setSyncIdCheckScreenContent() {
         setContent {
-            val logger = SystemLogger()
+            val logger = MemorisedLogger()
             SyncIdCheckScreen(
                 documentVariety = DocumentVariety.NFC_PASSPORT,
                 navController = rememberNavController(),

@@ -62,6 +62,7 @@ dependencies {
     testImplementation(libs.uk.gov.idcheck.sdk)
     testImplementation(libs.uk.gov.idcheck.ui.presentation)
     testImplementation(libs.uk.gov.logging.testdouble)
+    testImplementation(testFixtures(libs.uk.gov.logging.api))
     testImplementation(testFixtures(projects.libraries.analytics))
     testImplementation(testFixtures(projects.features.config.internalApi))
     testImplementation(testFixtures(projects.features.session.internalApi))
