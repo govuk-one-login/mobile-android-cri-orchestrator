@@ -35,7 +35,6 @@ dependencies {
     testFixturesImplementation(projects.sdk.internal)
 
     testImplementation(testFixtures(libs.uk.gov.logging.api))
-    testImplementation(libs.uk.gov.logging.testdouble)
     testImplementation(projects.features.config.publicApi)
 }
 

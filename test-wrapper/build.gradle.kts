@@ -31,7 +31,6 @@ dependencies {
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.uk.gov.logging.api)
     implementation(libs.uk.gov.logging.impl)
-    implementation(libs.uk.gov.logging.testdouble)
     implementation(libs.uk.gov.networking)
     implementation(platform(testwrapperlibs.firebase.bom))
     implementation(projects.features.config.publicApi)
