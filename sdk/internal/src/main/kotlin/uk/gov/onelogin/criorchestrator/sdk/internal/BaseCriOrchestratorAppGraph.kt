@@ -7,8 +7,8 @@ import dev.zacsweers.metro.Provides
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope
 import uk.gov.android.network.service.v2.NetworkService
-import uk.gov.logging.api.analytics.logging.AnalyticsLogger
 import uk.gov.logging.api.v3.Logger
+import uk.gov.logging.api.analytics.logging.v3.AnalyticsLogger
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.Config
 import uk.gov.onelogin.criorchestrator.libraries.architecture.CriOrchestratorService
 import uk.gov.onelogin.criorchestrator.libraries.di.CriOrchestratorAppScope

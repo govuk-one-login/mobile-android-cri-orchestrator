@@ -7,7 +7,7 @@ import org.junit.rules.TestRule
 import org.junit.runner.Description
 import org.junit.runners.model.Statement
 import uk.gov.logging.api.analytics.AnalyticsEvent
-import uk.gov.logging.api.analytics.logging.AnalyticsLogger
+import uk.gov.logging.api.analytics.logging.v3.AnalyticsLogger
 
 /**
  * A JUnit 4 test rule that logs analytics events to a file in the build directory.

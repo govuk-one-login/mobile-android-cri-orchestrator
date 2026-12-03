@@ -2,7 +2,7 @@ package uk.gov.onelogin.criorchestrator.sdk.publicapi
 
 import android.content.Context
 import uk.gov.android.network.service.v2.NetworkService
-import uk.gov.logging.api.analytics.logging.AnalyticsLogger
+import uk.gov.logging.api.analytics.logging.v3.AnalyticsLogger
 import uk.gov.logging.api.v3.Logger
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.Config
 import uk.gov.onelogin.criorchestrator.sdk.internal.CriOrchestratorSingletonImpl

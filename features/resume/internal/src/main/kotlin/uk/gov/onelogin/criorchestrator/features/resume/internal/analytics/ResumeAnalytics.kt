@@ -1,7 +1,7 @@
 package uk.gov.onelogin.criorchestrator.features.resume.internal.analytics
 
 import dev.zacsweers.metro.Inject
-import uk.gov.logging.api.analytics.logging.AnalyticsLogger
+import uk.gov.logging.api.analytics.logging.v3.AnalyticsLogger
 import uk.gov.logging.api.analytics.parameters.data.TaxonomyLevel2
 import uk.gov.logging.api.analytics.parameters.data.TaxonomyLevel3
 import uk.gov.logging.api.v3dot1.model.RequiredParameters
