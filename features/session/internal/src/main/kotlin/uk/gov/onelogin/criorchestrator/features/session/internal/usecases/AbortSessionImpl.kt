@@ -7,7 +7,7 @@ import kotlinx.coroutines.flow.first
 import uk.gov.android.network.api.v3.ApiResponse
 import uk.gov.android.network.service.TransportException
 import uk.gov.logging.api.LogTagProvider
-import uk.gov.logging.api.Logger
+import uk.gov.logging.api.v3.Logger
 import uk.gov.onelogin.criorchestrator.features.session.internal.network.abort.AbortSessionApi
 import uk.gov.onelogin.criorchestrator.features.session.internalapi.domain.AbortSession
 import uk.gov.onelogin.criorchestrator.features.session.internalapi.domain.SessionStore
@@ -25,7 +25,8 @@ class AbortSessionImpl(
         val session = sessionStore.read().first()
 
         if (session == null) {
-            logger.error(tag, "Tried to abort a non-existent session")
+            val errorMessage = "Tried to abort a non-existent session"
+            logger.error(tag, errorMessage, IllegalStateException(errorMessage))
 
             // Fail gracefully in case the session has somehow been aborted already
             return AbortSession.Result.Success

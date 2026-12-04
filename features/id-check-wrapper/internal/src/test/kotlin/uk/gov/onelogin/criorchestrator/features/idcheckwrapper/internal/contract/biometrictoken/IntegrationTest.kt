@@ -6,7 +6,7 @@ import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.BeforeEach
 import org.junit.jupiter.api.Test
 import uk.gov.idcheck.repositories.api.vendor.BiometricToken
-import uk.gov.logging.testdouble.SystemLogger
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.onelogin.criorchestrator.features.config.internalapi.FakeConfigStore
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.Config
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.SdkConfigKey
@@ -25,7 +25,7 @@ private const val SESSION_ID = "session_id"
 class IntegrationTest {
     private val documentType = DocumentVariety.NFC_PASSPORT
     private val configStore = FakeConfigStore()
-    private val logger = SystemLogger()
+    private val logger = MemorisedLogger()
     private val imposter = Imposter.createMockEngine()
     private lateinit var biometricTokenReader: BiometricTokenReader
 

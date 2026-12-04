@@ -13,9 +13,9 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import uk.gov.idcheck.repositories.api.vendor.BiometricToken
-import uk.gov.logging.api.v3dot1.logger.asLegacyEvent
+import uk.gov.logging.api.v3.MemorisedLogger
+import uk.gov.logging.api.v3.v3dot1.logger.asLegacyEvent
 import uk.gov.logging.api.v3dot1.model.ViewEvent
-import uk.gov.logging.testdouble.SystemLogger
 import uk.gov.onelogin.criorchestrator.features.config.internalapi.FakeConfigStore
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.Config
 import uk.gov.onelogin.criorchestrator.features.idcheckwrapper.internal.R
@@ -75,7 +75,7 @@ class SyncIdCheckScreenAnalyticsTest {
 
     private fun ComposeContentTestRule.setSyncIdCheckScreenContent() {
         setContent {
-            val logger = SystemLogger()
+            val logger = MemorisedLogger()
             SyncIdCheckScreen(
                 documentVariety = DocumentVariety.NFC_PASSPORT,
                 navController = rememberNavController(),

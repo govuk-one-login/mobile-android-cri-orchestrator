@@ -20,7 +20,7 @@ import uk.gov.android.network.api.v3.ApiResponse
 import uk.gov.android.network.service.ApiResponseException
 import uk.gov.android.network.service.TransportException
 import uk.gov.android.network.service.v2.NetworkServiceResponse
-import uk.gov.logging.testdouble.SystemLogger
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.onelogin.criorchestrator.features.session.internal.RemoteSessionReader
 import uk.gov.onelogin.criorchestrator.features.session.internal.SessionReader
 import uk.gov.onelogin.criorchestrator.features.session.internal.StubActiveSessionApiImpl
@@ -29,7 +29,7 @@ import uk.gov.onelogin.criorchestrator.libraries.androidutils.FakeUriBuilderImpl
 
 @ExperimentalCoroutinesApi
 class RemoteSessionReaderTest {
-    private val logger = SystemLogger()
+    private val logger = MemorisedLogger()
     private val activeSessionApi = spy(StubActiveSessionApiImpl())
 
     private lateinit var remoteSessionReader: SessionReader

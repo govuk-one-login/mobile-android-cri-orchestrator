@@ -34,7 +34,7 @@ dependencies {
     testFixturesImplementation(libs.uk.gov.networking)
     testFixturesImplementation(projects.sdk.internal)
 
-    testImplementation(libs.uk.gov.logging.testdouble)
+    testImplementation(testFixtures(libs.uk.gov.logging.api))
     testImplementation(projects.features.config.publicApi)
 }
 

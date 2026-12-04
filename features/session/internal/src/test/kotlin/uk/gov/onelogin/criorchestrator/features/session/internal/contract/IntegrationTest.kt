@@ -6,7 +6,7 @@ import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.BeforeEach
 import org.junit.jupiter.api.Test
-import uk.gov.logging.testdouble.SystemLogger
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.onelogin.criorchestrator.features.config.internalapi.FakeConfigStore
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.Config
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.SdkConfigKey
@@ -22,7 +22,7 @@ import uk.gov.onelogin.criorchestrator.libraries.testing.networking.createTestHt
 @ExperimentalCoroutinesApi
 class IntegrationTest {
     private val fakeConfigStore = FakeConfigStore()
-    private val logger = SystemLogger()
+    private val logger = MemorisedLogger()
     private val imposter = Imposter.createMockEngine()
 
     private lateinit var activeSessionApi: ActiveSessionApi

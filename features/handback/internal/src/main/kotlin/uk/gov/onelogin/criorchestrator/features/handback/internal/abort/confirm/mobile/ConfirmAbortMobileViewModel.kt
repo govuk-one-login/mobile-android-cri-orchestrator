@@ -13,7 +13,7 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import uk.gov.logging.api.LogTagProvider
-import uk.gov.logging.api.Logger
+import uk.gov.logging.api.v3.Logger
 import uk.gov.onelogin.criorchestrator.features.handback.internal.abort.confirm.ConfirmAbortState
 import uk.gov.onelogin.criorchestrator.features.handback.internal.analytics.HandbackAnalytics
 import uk.gov.onelogin.criorchestrator.features.handback.internal.analytics.HandbackScreenId
@@ -63,7 +63,8 @@ class ConfirmAbortMobileViewModel(
 
                 AbortSession.Result.Success -> {
                     if (redirectUri == null) {
-                        logger.error(tag, "Can't continue to GOV.UK - no redirect URI")
+                        val errorMessage = "Can't continue to GOV.UK - no redirect URI"
+                        logger.error(tag, errorMessage, IllegalStateException(errorMessage))
                         _actions.emit(ConfirmAbortMobileAction.NavigateToUnrecoverableError)
                     } else {
                         _actions.emit(ConfirmAbortMobileAction.ContinueGovUk(redirectUri))

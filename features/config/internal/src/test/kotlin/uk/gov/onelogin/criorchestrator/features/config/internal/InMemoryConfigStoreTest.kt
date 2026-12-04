@@ -6,7 +6,7 @@ import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.assertInstanceOf
-import uk.gov.logging.testdouble.SystemLogger
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.onelogin.criorchestrator.features.config.internalapi.ConfigStore
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.Config
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.StubStringConfigKey
@@ -14,7 +14,7 @@ import uk.gov.onelogin.criorchestrator.features.config.publicapi.stubConfig
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.stubStringConfigEntry
 
 class InMemoryConfigStoreTest {
-    private val logger = SystemLogger()
+    private val logger = MemorisedLogger()
 
     @Test
     fun `given empty config, when ask for missing value, it throws exception`() = runTest {

@@ -13,7 +13,7 @@ import org.mockito.Mockito
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
-import uk.gov.logging.testdouble.SystemLogger
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.onelogin.criorchestrator.features.handback.internal.appreview.AndroidRequestAppReview
 
 class AndroidRequestAppReviewTest {
@@ -23,7 +23,7 @@ class AndroidRequestAppReviewTest {
     private val androidRequestAppReview =
         AndroidRequestAppReview(
             activity = activity,
-            logger = SystemLogger(),
+            logger = MemorisedLogger(),
         )
 
     @BeforeEach

@@ -5,8 +5,8 @@ import dev.zacsweers.metro.createGraphFactory
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.launch
 import uk.gov.android.network.service.v2.NetworkService
-import uk.gov.logging.api.Logger
-import uk.gov.logging.api.analytics.logging.AnalyticsLogger
+import uk.gov.logging.api.analytics.logging.v3.AnalyticsLogger
+import uk.gov.logging.api.v3.Logger
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.Config
 import uk.gov.onelogin.criorchestrator.sdk.internal.config.fromUserConfig
 import uk.gov.onelogin.criorchestrator.sdk.sharedapi.CriOrchestratorAppGraph

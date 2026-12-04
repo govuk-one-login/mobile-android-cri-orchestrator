@@ -11,11 +11,10 @@ dependencies {
     implementation(projects.libraries.di)
     testImplementation(projects.features.config.internalApi)
 
-    testFixturesImplementation(libs.uk.gov.logging.testdouble)
     testFixturesImplementation(projects.features.config.internalApi)
     testFixturesImplementation(testFixtures(projects.features.config.internalApi))
 
-    testImplementation(libs.uk.gov.logging.testdouble)
+    testImplementation(testFixtures(libs.uk.gov.logging.api))
     testImplementation(testFixtures(projects.features.config.publicApi))
 }
 

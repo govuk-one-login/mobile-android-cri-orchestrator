@@ -11,7 +11,6 @@ dependencies {
     implementation(libs.uk.gov.logging.api)
     implementation(projects.libraries.di)
 
-    testImplementation(libs.uk.gov.logging.testdouble)
     testImplementation(testFixtures(projects.features.config.publicApi))
     testFixturesImplementation(testFixtures(projects.features.idCheckWrapper.publicApi))
 }
