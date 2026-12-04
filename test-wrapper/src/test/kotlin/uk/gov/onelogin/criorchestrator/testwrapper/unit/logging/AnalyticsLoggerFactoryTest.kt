@@ -5,9 +5,9 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import kotlin.test.assertEquals
 import org.junit.After
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
-import org.junit.jupiter.api.assertInstanceOf
 import org.junit.runner.RunWith
 import org.mockito.kotlin.mock
 import uk.gov.logging.api.analytics.logging.v3.AnalyticsLogger
@@ -19,6 +19,10 @@ class AnalyticsLoggerFactoryTest {
     private val context = ApplicationProvider.getApplicationContext<Context>()
 
     @Before
+    fun setUp() {
+        AnalyticsLoggerFactory.testAnalyticsLogger = null
+    }
+
     @After
     fun resetTestAnalyticsLogger() {
         AnalyticsLoggerFactory.testAnalyticsLogger = null
@@ -26,7 +30,7 @@ class AnalyticsLoggerFactoryTest {
 
     @Test
     fun `given no test analytics logger then it returns a Firebase analytics logger`() {
-        assertInstanceOf<FirebaseAnalyticsLogger>(AnalyticsLoggerFactory.createAnalyticsLogger(context))
+        assertTrue(AnalyticsLoggerFactory.createAnalyticsLogger(context) is FirebaseAnalyticsLogger)
     }
 
     @Test
