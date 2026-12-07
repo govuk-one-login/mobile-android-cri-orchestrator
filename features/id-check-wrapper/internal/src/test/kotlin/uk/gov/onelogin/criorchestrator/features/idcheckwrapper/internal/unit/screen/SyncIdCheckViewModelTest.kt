@@ -24,7 +24,7 @@ import org.mockito.kotlin.times
 import org.mockito.kotlin.verify
 import uk.gov.idcheck.repositories.api.vendor.BiometricToken
 import uk.gov.idcheck.sdk.IdCheckSdkExitState
-import uk.gov.logging.testdouble.SystemLogger
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.onelogin.criorchestrator.features.config.internalapi.ConfigStore
 import uk.gov.onelogin.criorchestrator.features.config.internalapi.FakeConfigStore
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.Config
@@ -57,7 +57,7 @@ import uk.gov.onelogin.criorchestrator.libraries.testing.MainDispatcherExtension
 
 @ExtendWith(MainDispatcherExtension::class)
 class SyncIdCheckViewModelTest {
-    private val logger = SystemLogger()
+    private val logger = MemorisedLogger()
     private val documentVariety = DocumentVariety.NFC_PASSPORT
     private var bypassIdCheckAsyncBackend = false
     private var enableManualLauncher = false
@@ -330,6 +330,26 @@ class SyncIdCheckViewModelTest {
                 awaitItem(),
             )
         }
+    }
+
+    @Test
+    fun `given no session in the sessionStore or saved state then it logs the error and rethrows`() {
+        val exception =
+            assertThrows<NullPointerException> {
+                SyncIdCheckViewModel(
+                    configStore = configStore,
+                    logger = logger,
+                    launcherDataReader = launcherDataReader,
+                    analytics = analytics,
+                    sessionStore = FakeSessionStore(session = null),
+                    idCheckSdkActiveStateStore = idCheckSdkActiveStateStore,
+                    savedStateHandle = SavedStateHandle(),
+                    dispatchers = dispatchers,
+                )
+            }
+
+        assertTrue(logger.contains("No session found in Session Store nor Saved State Handle"))
+        assertTrue(logger.contains(exception))
     }
 
     @Test

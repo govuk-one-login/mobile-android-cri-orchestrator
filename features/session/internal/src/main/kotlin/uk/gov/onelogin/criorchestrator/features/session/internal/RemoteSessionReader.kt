@@ -9,7 +9,7 @@ import uk.gov.android.network.api.v3.ApiResponse
 import uk.gov.android.network.service.TransportException
 import uk.gov.android.network.service.v2.NetworkServiceResponse
 import uk.gov.logging.api.LogTagProvider
-import uk.gov.logging.api.Logger
+import uk.gov.logging.api.v3.Logger
 import uk.gov.onelogin.criorchestrator.features.session.internal.network.activesession.ActiveSessionApi
 import uk.gov.onelogin.criorchestrator.features.session.internal.network.activesession.ActiveSessionApiResponse
 import uk.gov.onelogin.criorchestrator.features.session.internalapi.domain.Session
@@ -70,7 +70,8 @@ class RemoteSessionReader(
                 disableBrpJourney = disableBrpJourney,
             )
         } ?: run {
-            logger.error(tag, "Failed to parse active session response - disableBrpJourney flag missing")
+            val errorMessage = "Failed to parse active session response - disableBrpJourney flag missing"
+            logger.error(tag = tag, message = errorMessage, throwable = RuntimeException(errorMessage))
             null
         }
     } catch (e: IllegalArgumentException) {

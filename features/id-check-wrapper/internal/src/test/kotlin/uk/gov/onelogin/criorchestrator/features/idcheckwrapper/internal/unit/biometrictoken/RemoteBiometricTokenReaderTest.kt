@@ -9,7 +9,7 @@ import org.mockito.kotlin.whenever
 import uk.gov.android.network.api.v3.ApiResponse
 import uk.gov.android.network.service.ApiResponseException
 import uk.gov.android.network.service.TransportException
-import uk.gov.logging.api.Logger
+import uk.gov.logging.api.v3.Logger
 import uk.gov.onelogin.criorchestrator.features.idcheckwrapper.internal.biometrictoken.BiometricTokenReader
 import uk.gov.onelogin.criorchestrator.features.idcheckwrapper.internal.biometrictoken.BiometricTokenResult
 import uk.gov.onelogin.criorchestrator.features.idcheckwrapper.internal.biometrictoken.RemoteBiometricTokenReader

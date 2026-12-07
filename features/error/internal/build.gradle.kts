@@ -30,8 +30,6 @@ dependencies {
     implementation(projects.libraries.navigation)
 
     testImplementation(testFixtures(projects.libraries.analytics))
-
-    testImplementation(libs.uk.gov.logging.testdouble)
 }
 
 mavenPublishingConfig {

@@ -5,7 +5,7 @@ import com.google.android.play.core.review.ReviewManagerFactory
 import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.tasks.await
 import uk.gov.logging.api.LogTagProvider
-import uk.gov.logging.api.Logger
+import uk.gov.logging.api.v3.Logger
 
 @Inject
 class AndroidRequestAppReview(private val activity: Activity, private val logger: Logger) :

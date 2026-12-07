@@ -1,6 +1,6 @@
 package uk.gov.onelogin.criorchestrator.features.idcheckwrapper.internal.screen
 
-import uk.gov.logging.api.Logger
+import uk.gov.logging.api.v3.Logger
 import uk.gov.onelogin.criorchestrator.features.idcheckwrapper.internal.model.LauncherData
 
 sealed interface SyncIdCheckAction {

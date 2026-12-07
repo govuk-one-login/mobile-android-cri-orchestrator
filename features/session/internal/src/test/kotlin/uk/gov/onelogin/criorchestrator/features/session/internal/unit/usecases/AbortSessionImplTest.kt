@@ -12,7 +12,7 @@ import uk.gov.android.network.api.v3.ApiResponse
 import uk.gov.android.network.service.ApiResponseException
 import uk.gov.android.network.service.TransportException
 import uk.gov.android.network.service.v2.NetworkServiceResponse
-import uk.gov.logging.testdouble.SystemLogger
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.onelogin.criorchestrator.features.session.internal.network.abort.AbortSessionApi
 import uk.gov.onelogin.criorchestrator.features.session.internal.usecases.AbortSessionImpl
 import uk.gov.onelogin.criorchestrator.features.session.internalapi.domain.AbortSession
@@ -28,7 +28,7 @@ class AbortSessionImplTest {
             session = session,
         )
     private val abortSessionApi = mock<AbortSessionApi>()
-    private val logger = SystemLogger()
+    private val logger = MemorisedLogger()
 
     private val abortSession =
         AbortSessionImpl(

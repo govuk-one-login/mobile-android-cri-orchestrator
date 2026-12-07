@@ -19,7 +19,7 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import uk.gov.idcheck.sdk.IdCheckSdkExitState
-import uk.gov.logging.api.Logger
+import uk.gov.logging.api.v3.Logger
 import uk.gov.onelogin.criorchestrator.features.config.internalapi.ConfigStore
 import uk.gov.onelogin.criorchestrator.features.config.publicapi.SdkConfigKey
 import uk.gov.onelogin.criorchestrator.features.idcheckwrapper.internal.R
@@ -259,7 +259,8 @@ class SyncIdCheckViewModel(
             } catch (e: NullPointerException) {
                 logger.error(
                     tag = this::class.java.simpleName,
-                    msg = "No session found in Session Store nor Saved State Handle",
+                    message = "No session found in Session Store nor Saved State Handle",
+                    throwable = e,
                 )
                 throw e
             }

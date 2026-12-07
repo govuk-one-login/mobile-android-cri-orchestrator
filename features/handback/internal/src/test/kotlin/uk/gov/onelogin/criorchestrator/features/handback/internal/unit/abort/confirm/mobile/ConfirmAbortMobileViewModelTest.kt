@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.extension.ExtendWith
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.verify
-import uk.gov.logging.testdouble.SystemLogger
+import uk.gov.logging.api.v3.MemorisedLogger
 import uk.gov.onelogin.criorchestrator.features.handback.internal.abort.confirm.ConfirmAbortState
 import uk.gov.onelogin.criorchestrator.features.handback.internal.abort.confirm.mobile.ConfirmAbortMobileAction
 import uk.gov.onelogin.criorchestrator.features.handback.internal.abort.confirm.mobile.ConfirmAbortMobileConstants
@@ -26,7 +26,7 @@ import uk.gov.onelogin.criorchestrator.libraries.testing.MainDispatcherExtension
 @ExtendWith(MainDispatcherExtension::class)
 class ConfirmAbortMobileViewModelTest {
     private val analytics = mock<HandbackAnalytics>()
-    private val logger = SystemLogger()
+    private val logger = MemorisedLogger()
     private val abortSession = StubAbortSession()
     private val redirectUri = "https://example-mam-uri"
     private val session =

@@ -38,7 +38,6 @@ dependencies {
     testFixturesImplementation(testFixtures(projects.features.session.publicApi))
 
     testImplementation(testFixtures(projects.libraries.analytics))
-    testImplementation(libs.uk.gov.logging.testdouble)
     testImplementation(projects.features.idCheckWrapper.internalApi)
     testImplementation(testFixtures(projects.features.session.internalApi))
     testImplementation(kotlin("test-junit5"))

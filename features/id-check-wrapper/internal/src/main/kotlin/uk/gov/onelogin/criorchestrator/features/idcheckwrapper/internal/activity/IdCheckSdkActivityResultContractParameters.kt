@@ -1,7 +1,7 @@
 package uk.gov.onelogin.criorchestrator.features.idcheckwrapper.internal.activity
 
 import uk.gov.idcheck.sdk.IdCheckSdkActivityResultContract
-import uk.gov.logging.api.Logger
+import uk.gov.logging.api.v3.Logger
 import uk.gov.onelogin.criorchestrator.features.idcheckwrapper.internal.model.ExitStateOption
 
 data class IdCheckSdkActivityResultContractParameters(
