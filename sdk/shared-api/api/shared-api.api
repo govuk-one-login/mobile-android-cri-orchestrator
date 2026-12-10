@@ -1,0 +1,22 @@
+public final class metro/hints/UkGovOneloginCriorchestratorSdkSharedapiCriOrchestratorAppGraphUk_gov_onelogin_criorchestrator_libraries_di_CriOrchestratorAppScopeKt {
+	public static final synthetic fun uk_gov_onelogin_criorchestrator_libraries_di_CriOrchestratorAppScope (Luk/gov/onelogin/criorchestrator/sdk/sharedapi/CriOrchestratorAppGraph;)V
+}
+
+public final class metro/hints/UkGovOneloginCriorchestratorSdkSharedapiCriOrchestratorGraphUk_gov_onelogin_criorchestrator_libraries_di_CriOrchestratorScopeKt {
+	public static final synthetic fun uk_gov_onelogin_criorchestrator_libraries_di_CriOrchestratorScope (Luk/gov/onelogin/criorchestrator/sdk/sharedapi/CriOrchestratorGraph;)V
+}
+
+public abstract interface class uk/gov/onelogin/criorchestrator/sdk/sharedapi/CriOrchestratorAppGraph {
+}
+
+public abstract interface class uk/gov/onelogin/criorchestrator/sdk/sharedapi/CriOrchestratorGraph {
+}
+
+public abstract interface class uk/gov/onelogin/criorchestrator/sdk/sharedapi/CriOrchestratorSdk {
+	public static final field Companion Luk/gov/onelogin/criorchestrator/sdk/sharedapi/CriOrchestratorSdk$Companion;
+	public abstract fun getAppGraph ()Luk/gov/onelogin/criorchestrator/sdk/sharedapi/CriOrchestratorAppGraph;
+}
+
+public final class uk/gov/onelogin/criorchestrator/sdk/sharedapi/CriOrchestratorSdk$Companion {
+}
+
