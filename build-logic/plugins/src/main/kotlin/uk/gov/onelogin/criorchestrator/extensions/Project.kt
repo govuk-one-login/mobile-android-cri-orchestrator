@@ -1,6 +1,8 @@
 package uk.gov.onelogin.criorchestrator.extensions
 
 import org.gradle.api.Project
+import org.gradle.kotlin.dsl.configure
+import uk.gov.pipelines.GdsExtension
 
 /**
  * Gets the module path in the style of a Java package.
@@ -26,3 +28,12 @@ fun Project.modulePathAsArtifactId(): String {
     val projectPath = project.projectDir.relativeTo(project.rootDir).toString().split("/")
     return projectPath.drop(1).joinToString("-")
 }
+
+fun Project.configureAbiValidation() {
+    configure<GdsExtension> {
+        this.abiValidation = isPublicApiModule()
+    }
+}
+
+private fun Project.isPublicApiModule(): Boolean =
+    name.contains(Regex("(public|shared)-api"))
