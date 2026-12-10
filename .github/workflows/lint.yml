@@ -71,6 +71,35 @@ jobs:
           GITHUB_ACTOR: ${{ secrets.MODULE_FETCH_TOKEN_USERNAME}}
           GITHUB_TOKEN: ${{ secrets.MODULE_FETCH_TOKEN }}
 
+  validate-binary-compatibility:
+    runs-on: ubuntu-latest
+    name: Validate binary compatibility
+    permissions:
+      # Set permissions for ${{ secrets.GITHUB_TOKEN }}
+      # https://docs.github.com/en/actions/security-guides/automatic-token-authentication
+      packages: read
+
+    steps:
+      - name: Run checkout github action
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          lfs: 'true'
+          submodules: 'true'
+          fetch-depth: 0
+
+      - name: Set up GitHub runner
+        uses: ./mobile-android-pipelines/actions/common-prerequisites
+
+      - name: Cache mobile-android-pipelines build
+        uses: ./actions/cache-pipelines-build
+
+      - name: Validate binary compatibility
+        uses: ./mobile-android-pipelines/actions/validate-binary-compatibility
+        with:
+          github-packages-user: ${{ secrets.MODULE_FETCH_TOKEN_USERNAME }}
+          github-packages-token: ${{ secrets.MODULE_FETCH_TOKEN }}
+
+
   lint-github-actions:
     name: Lint Github Actions
     runs-on: ubuntu-latest
