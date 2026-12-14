@@ -4,6 +4,7 @@ import com.android.build.api.dsl.LibraryExtension
 import org.gradle.accessors.dm.LibrariesForLibs
 import org.jetbrains.kotlin.gradle.dsl.KotlinAndroidProjectExtension
 import uk.gov.onelogin.criorchestrator.extensions.androidTestDependencies
+import uk.gov.onelogin.criorchestrator.extensions.configureAbiValidation
 import uk.gov.onelogin.criorchestrator.extensions.excludeAndroidClassesFromJacocoCoverage
 import uk.gov.onelogin.criorchestrator.extensions.disableJavadocGeneration
 import uk.gov.onelogin.criorchestrator.extensions.kotlinTestDependencies
@@ -35,6 +36,8 @@ configure<LibraryExtension> {
 configure<KotlinAndroidProjectExtension> {
     setJavaVersion()
 }
+
+project.configureAbiValidation()
 
 // https://govukverify.atlassian.net/browse/DCMAW-11888
 // https://github.com/Kotlin/dokka/issues/2956

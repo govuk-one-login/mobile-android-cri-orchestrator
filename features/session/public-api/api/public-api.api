@@ -1,0 +1,16 @@
+public final class metro/hints/UkGovOneloginCriorchestratorFeaturesSessionPublicapiRefreshActiveSessionProvidersUk_gov_onelogin_criorchestrator_libraries_di_CriOrchestratorAppScopeKt {
+	public static final synthetic fun uk_gov_onelogin_criorchestrator_libraries_di_CriOrchestratorAppScope (Luk/gov/onelogin/criorchestrator/features/session/publicapi/RefreshActiveSessionProviders;)V
+}
+
+public abstract interface class uk/gov/onelogin/criorchestrator/features/session/publicapi/RefreshActiveSession {
+	public abstract fun invoke (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public abstract interface class uk/gov/onelogin/criorchestrator/features/session/publicapi/RefreshActiveSessionProviders {
+	public abstract fun refreshActiveSession ()Luk/gov/onelogin/criorchestrator/features/session/publicapi/RefreshActiveSession;
+}
+
+public final class uk/gov/onelogin/criorchestrator/features/session/publicapi/RefreshActiveSessionProvidersKt {
+	public static final fun getRefreshActiveSession (Luk/gov/onelogin/criorchestrator/sdk/sharedapi/CriOrchestratorSdk;)Luk/gov/onelogin/criorchestrator/features/session/publicapi/RefreshActiveSession;
+}
+
