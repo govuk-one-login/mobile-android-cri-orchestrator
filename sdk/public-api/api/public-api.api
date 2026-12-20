@@ -1,0 +1,10 @@
+public final class uk/gov/onelogin/criorchestrator/sdk/publicapi/CriOrchestratorSdkExt {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/onelogin/criorchestrator/sdk/publicapi/CriOrchestratorSdkExt;
+	public final fun create (Luk/gov/onelogin/criorchestrator/sdk/sharedapi/CriOrchestratorSdk$Companion;Luk/gov/android/network/service/v2/NetworkService;Luk/gov/logging/api/analytics/logging/v3/AnalyticsLogger;Luk/gov/onelogin/criorchestrator/features/config/publicapi/Config;Luk/gov/logging/api/v3/Logger;Landroid/content/Context;)Luk/gov/onelogin/criorchestrator/sdk/sharedapi/CriOrchestratorSdk;
+}
+
+public final class uk/gov/onelogin/criorchestrator/sdk/publicapi/RememberCriOrchestratorKt {
+	public static final fun rememberCriOrchestrator (Luk/gov/onelogin/criorchestrator/sdk/sharedapi/CriOrchestratorSdk;Landroidx/compose/runtime/Composer;I)Luk/gov/onelogin/criorchestrator/sdk/sharedapi/CriOrchestratorGraph;
+}
+
